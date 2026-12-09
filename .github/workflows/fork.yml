@@ -32,7 +32,6 @@ jobs:
     uses: zysys/github-workflows/.github/workflows/fork.yml@d20befec3210bbca387dd98f43f71cce48b75f16 # d20befec3210bbca387dd98f43f71cce48b75f16
     permissions:
       contents: write
-    secrets: inherit
     with:
       scripts_ref: d20befec3210bbca387dd98f43f71cce48b75f16
       mirror: master
